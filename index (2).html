@@ -1,0 +1,899 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UrbanGlow Salon & Studio | Panipat</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts: Playfair Display & Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['Playfair Display', 'serif'],
+                        sans: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        gold: {
+                            400: '#facc15',
+                            500: '#eab308',
+                            600: '#ca8a04',
+                            accent: '#D4AF37',
+                            light: '#F4E8C1'
+                        },
+                        charcoal: {
+                            800: '#1e2022',
+                            900: '#121315',
+                            950: '#0a0b0d'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom scrollbar and smooth aesthetic enhancements */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #121315;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #333;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #D4AF37;
+        }
+    </style>
+</head>
+<body class="bg-charcoal-950 text-slate-100 font-sans antialiased selection:bg-amber-500 selection:text-black">
+
+    <header class="sticky top-0 z-50 bg-charcoal-900/90 backdrop-blur-md border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="#hero" class="flex items-center space-x-3 group">
+                <div class="w-11 h-11 rounded-full bg-gradient-to-tr from-amber-600 to-amber-300 flex items-center justify-center text-black font-serif font-bold text-xl shadow-lg shadow-amber-500/20 group-hover:scale-105 transition-transform">
+                    UG
+                </div>
+                <div>
+                    <span class="text-xl font-serif font-bold tracking-wider text-white block">URBANGLOW</span>
+                    <span class="text-[10px] tracking-widest text-amber-400 uppercase font-medium">Salon & Studio</span>
+                </div>
+            </a>
+            
+            <nav class="hidden lg:flex items-center space-x-8 text-sm font-medium tracking-wide">
+                <a href="#hero" class="hover:text-amber-400 transition-colors">Home</a>
+                <a href="#about" class="hover:text-amber-400 transition-colors">About Us</a>
+                <a href="#services" class="hover:text-amber-400 transition-colors">Services</a>
+                <a href="#packages" class="hover:text-amber-400 transition-colors">Packages</a>
+                <a href="#pricing" class="hover:text-amber-400 transition-colors">Pricing</a>
+                <a href="#gallery" class="hover:text-amber-400 transition-colors">Gallery</a>
+                <a href="#reviews" class="hover:text-amber-400 transition-colors">Reviews</a>
+            </nav>
+
+            <div class="flex items-center space-x-4">
+                <a href="#book" class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-black text-xs font-bold uppercase tracking-wider shadow-lg shadow-amber-500/20 transition-all transform hover:-translate-y-0.5">
+                    <i class="fa-solid fa-calendar-check mr-2"></i> Book Appointment
+                </a>
+                <button id="mobileMenuBtn" class="lg:hidden p-2.5 rounded-xl bg-white/5 border border-white/10 hover:bg-white/10 transition-colors text-amber-400">
+                    <i class="fa-solid fa-bars text-lg"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobileMenu" class="hidden lg:hidden bg-charcoal-900 border-b border-white/10 px-6 py-6 space-y-4">
+            <a href="#hero" class="block text-base font-medium hover:text-amber-400 transition-colors">Home</a>
+            <a href="#about" class="block text-base font-medium hover:text-amber-400 transition-colors">About Us</a>
+            <a href="#services" class="block text-base font-medium hover:text-amber-400 transition-colors">Services</a>
+            <a href="#packages" class="block text-base font-medium hover:text-amber-400 transition-colors">Packages</a>
+            <a href="#pricing" class="block text-base font-medium hover:text-amber-400 transition-colors">Pricing</a>
+            <a href="#gallery" class="block text-base font-medium hover:text-amber-400 transition-colors">Gallery</a>
+            <a href="#reviews" class="block text-base font-medium hover:text-amber-400 transition-colors">Reviews</a>
+            <div class="pt-4 border-t border-white/10">
+                <a href="#book" class="w-full inline-flex items-center justify-center px-5 py-3 rounded-xl bg-amber-500 text-black font-bold text-sm tracking-wider uppercase shadow-md">
+                    Book Appointment
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-grow">
+        <section id="hero" class="relative min-h-[90vh] flex items-center justify-center overflow-hidden py-24">
+            <div class="absolute inset-0 z-0">
+                <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&q=80&w=1920" alt="Salon interior" class="w-full h-full object-cover opacity-25 filter grayscale contrast-125" onerror="this.src='https://placehold.co/1920x1080/121315/D4AF37?text=UrbanGlow+Salon'">
+                <div class="absolute inset-0 bg-gradient-to-t from-charcoal-950 via-charcoal-950/70 to-transparent"></div>
+            </div>
+
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+                <span class="inline-flex items-center px-4 py-1.5 rounded-full text-xs font-semibold uppercase tracking-widest bg-amber-500/10 text-amber-400 border border-amber-500/30 mb-6">
+                    <i class="fa-solid fa-sparkles mr-2"></i> Model Town, Panipat
+                </span>
+                <h1 class="text-4xl sm:text-6xl md:text-7xl font-serif font-bold tracking-tight mb-6 leading-tight">
+                    Your Style. <br><span class="bg-gradient-to-r from-amber-300 via-amber-400 to-amber-600 bg-clip-text text-transparent">Your Confidence.</span>
+                </h1>
+                <p class="text-lg sm:text-xl text-slate-300 max-w-2xl mx-auto mb-10 font-light leading-relaxed">
+                    Professional hair, beauty and grooming services designed around you in a modern, friendly environment.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                    <a href="#book" class="w-full sm:w-auto px-8 py-4 rounded-full bg-amber-500 hover:bg-amber-400 text-black font-bold text-sm tracking-wider uppercase shadow-xl shadow-amber-500/20 transition-all transform hover:-translate-y-1">
+                        Book Appointment
+                    </a>
+                    <a href="#services" class="w-full sm:w-auto px-8 py-4 rounded-full bg-white/5 hover:bg-white/10 border border-white/20 text-white font-bold text-sm tracking-wider uppercase transition-all">
+                        Explore Services
+                    </a>
+                </div>
+
+                <div class="mt-16 grid grid-cols-2 md:grid-cols-4 gap-6 pt-12 border-t border-white/10 text-left">
+                    <div class="p-4 rounded-2xl bg-white/5 border border-white/5 backdrop-blur-sm">
+                        <div class="text-amber-400 font-serif text-2xl font-bold mb-1">10+ Yrs</div>
+                        <div class="text-xs text-slate-400 uppercase tracking-wider">Expert Experience</div>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-white/5 border border-white/5 backdrop-blur-sm">
+                        <div class="text-amber-400 font-serif text-2xl font-bold mb-1">4.9 ★</div>
+                        <div class="text-xs text-slate-400 uppercase tracking-wider">Customer Rating</div>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-white/5 border border-white/5 backdrop-blur-sm">
+                        <div class="text-amber-400 font-serif text-2xl font-bold mb-1">100%</div>
+                        <div class="text-xs text-slate-400 uppercase tracking-wider">Hygiene Guaranteed</div>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-white/5 border border-white/5 backdrop-blur-sm">
+                        <div class="text-amber-400 font-serif text-2xl font-bold mb-1">Unisex</div>
+                        <div class="text-xs text-slate-400 uppercase tracking-wider">Salon & Studio</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="py-24 bg-charcoal-900 border-t border-white/10">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <span class="text-amber-400 font-semibold text-xs uppercase tracking-widest block mb-2">About UrbanGlow</span>
+                        <h2 class="text-3xl sm:text-4xl font-serif font-bold mb-6">Redefining Grooming & Beauty in Panipat</h2>
+                        <p class="text-slate-300 mb-6 leading-relaxed font-light">
+                            Founded in 2021 in Model Town, Panipat, UrbanGlow Salon & Studio is a modern unisex destination combining advanced styling techniques with affordable pricing. Our mission is simple: <strong class="text-white font-normal italic">"To help every customer look confident, feel comfortable, and leave with a style they love."</strong>
+                        </p>
+                        <p class="text-slate-300 mb-8 leading-relaxed font-light">
+                            Whether you need a quick refreshing haircut, professional hair coloring, a rejuvenating facial, or complete wedding grooming packages, our experienced specialists deliver perfection every time.
+                        </p>
+                        <div class="grid grid-cols-2 gap-6">
+                            <div class="p-4 rounded-xl bg-charcoal-950 border border-white/10">
+                                <h4 class="font-serif font-bold text-amber-400 text-lg mb-1">Our Mission</h4>
+                                <p class="text-xs text-slate-400 leading-relaxed">Confidence & comfort with styles you adore.</p>
+                            </div>
+                            <div class="p-4 rounded-xl bg-charcoal-950 border border-white/10">
+                                <h4 class="font-serif font-bold text-amber-400 text-lg mb-1">Our Vision</h4>
+                                <p class="text-xs text-slate-400 leading-relaxed">Panipat's most trusted grooming studio.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-4">
+                        <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&q=80&w=800" alt="Hair styling" class="rounded-2xl object-cover h-64 w-full shadow-2xl border border-white/10" onerror="this.src='https://placehold.co/600x600/121315/D4AF37?text=Styling'">
+                        <img src="https://images.unsplash.com/photo-1512290900722-9a70f8a262c5?auto=format&fit=crop&q=80&w=800" alt="Skincare" class="rounded-2xl object-cover h-64 w-full shadow-2xl border border-white/10 mt-8" onerror="this.src='https://placehold.co/600x600/121315/D4AF37?text=Facial'">
+                    </div>
+                </div>
+
+                <!-- Team Section -->
+                <div class="mt-24">
+                    <div class="text-center max-w-xl mx-auto mb-16">
+                        <span class="text-amber-400 font-semibold text-xs uppercase tracking-widest block mb-2">Expert Team</span>
+                        <h3 class="text-3xl font-serif font-bold">Meet Our Professionals</h3>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                        <div class="p-6 rounded-2xl bg-charcoal-950 border border-white/10 text-center group hover:border-amber-500/50 transition-colors">
+                            <div class="w-24 h-24 mx-auto rounded-full bg-amber-500/10 border-2 border-amber-500/30 flex items-center justify-center text-amber-400 font-serif font-bold text-2xl mb-4 group-hover:scale-105 transition-transform">
+                                RS
+                            </div>
+                            <h4 class="font-serif font-bold text-lg mb-1">Rahul Sharma</h4>
+                            <p class="text-xs text-amber-400 font-medium uppercase tracking-wider mb-2">Founder & Senior Stylist</p>
+                            <p class="text-xs text-slate-400">10+ years experience in men's styling & beard design.</p>
+                        </div>
+                        <div class="p-6 rounded-2xl bg-charcoal-950 border border-white/10 text-center group hover:border-amber-500/50 transition-colors">
+                            <div class="w-24 h-24 mx-auto rounded-full bg-amber-500/10 border-2 border-amber-500/30 flex items-center justify-center text-amber-400 font-serif font-bold text-2xl mb-4 group-hover:scale-105 transition-transform">
+                                PV
+                            </div>
+                            <h4 class="font-serif font-bold text-lg mb-1">Priya Verma</h4>
+                            <p class="text-xs text-amber-400 font-medium uppercase tracking-wider mb-2">Senior Hair & Beauty Expert</p>
+                            <p class="text-xs text-slate-400">7+ years specializing in hair colouring & premium facials.</p>
+                        </div>
+                        <div class="p-6 rounded-2xl bg-charcoal-950 border border-white/10 text-center group hover:border-amber-500/50 transition-colors">
+                            <div class="w-24 h-24 mx-auto rounded-full bg-amber-500/10 border-2 border-amber-500/30 flex items-center justify-center text-amber-400 font-serif font-bold text-2xl mb-4 group-hover:scale-105 transition-transform">
+                                AK
+                            </div>
+                            <h4 class="font-serif font-bold text-lg mb-1">Aman Kumar</h4>
+                            <p class="text-xs text-amber-400 font-medium uppercase tracking-wider mb-2">Grooming Specialist</p>
+                            <p class="text-xs text-slate-400">5+ years in men's grooming, cuts & modern styling.</p>
+                        </div>
+                        <div class="p-6 rounded-2xl bg-charcoal-950 border border-white/10 text-center group hover:border-amber-500/50 transition-colors">
+                            <div class="w-24 h-24 mx-auto rounded-full bg-amber-500/10 border-2 border-amber-500/30 flex items-center justify-center text-amber-400 font-serif font-bold text-2xl mb-4 group-hover:scale-105 transition-transform">
+                                NS
+                            </div>
+                            <h4 class="font-serif font-bold text-lg mb-1">Neha Singh</h4>
+                            <p class="text-xs text-amber-400 font-medium uppercase tracking-wider mb-2">Beauty Specialist</p>
+                            <p class="text-xs text-slate-400">6+ years in skincare, facials & bridal grooming.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="py-24 border-t border-white/10">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-16">
+                    <span class="text-amber-400 font-semibold text-xs uppercase tracking-widest block mb-2">Our Offerings</span>
+                    <h2 class="text-3xl sm:text-4xl font-serif font-bold mb-4">Professional Salon Services</h2>
+                    <p class="text-slate-400">Choose from our wide range of hair, skin, and grooming treatments.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Hair Services Card -->
+                    <div class="p-8 rounded-3xl bg-charcoal-900 border border-white/10 flex flex-col justify-between hover:border-amber-500/40 transition-all shadow-xl">
+                        <div>
+                            <div class="w-12 h-12 rounded-2xl bg-amber-500/10 text-amber-400 flex items-center justify-center text-xl mb-6">
+                                <i class="fa-solid fa-scissors"></i>
+                            </div>
+                            <h3 class="text-2xl font-serif font-bold mb-4">Hair Services</h3>
+                            <ul class="space-y-3.5 mb-8 text-sm text-slate-300">
+                                <li class="flex justify-between items-center border-b border-white/5 pb-2"><span>Basic Haircut</span> <strong class="text-amber-400">₹150</strong></li>
+                                <li class="flex justify-between items-center border-b border-white/5 pb-2"><span>Premium Haircut</span> <strong class="text-amber-400">₹250</strong></li>
+                                <li class="flex justify-between items-center border-b border-white/5 pb-2"><span>Hair Spa</span> <strong class="text-amber-400">₹600</strong></li>
+                                <li class="flex justify-between items-center border-b border-white/5 pb-2"><span>Hair Smoothening</span> <strong class="text-amber-400">₹2,500+</strong></li>
+                                <li class="flex justify-between items-center border-b border-white/5 pb-2"><span>Keratin Treatment</span> <strong class="text-amber-400">₹3,000+</strong></li>
+                                <li class="flex justify-between items-center"><span>Global Hair Colour</span> <strong class="text-amber-400">₹1,500+</strong></li>
+                            </ul>
+                        </div>
+                        <a href="#book" onclick="selectServiceForm('Hair Services')" class="w-full py-3 rounded-xl bg-white/5 hover:bg-amber-500 hover:text-black font-bold text-xs uppercase tracking-wider text-center transition-all border border-white/10">
+                            Book Hair Service
+                        </a>
+                    </div>
+
+                    <!-- Skin & Facial Services Card -->
+                    <div class="p-8 rounded-3xl bg-charcoal-900 border border-white/10 flex flex-col justify-between hover:border-amber-500/40 transition-all shadow-xl">
+                        <div>
+                            <div class="w-12 h-12 rounded-2xl bg-amber-500/10 text-amber-400 flex items-center justify-center text-xl mb-6">
+                                <i class="fa-solid fa-spa"></i>
+                            </div>
+                            <h3 class="text-2xl font-serif font-bold mb-4">Skin & Facials</h3>
+                            <ul class="space-y-3.5 mb-8 text-sm text-slate-300">
+                                <li class="flex justify-between items-center border-b border-white/5 pb-2"><span>Basic Cleanup</span> <strong class="text-amber-400">₹300</strong></li>
+                                <li class="flex justify-between items-center border-b border-white/5 pb-2"><span>Fruit Facial</span> <strong class="text-amber-400">₹500</strong></li>
+                                <li class="flex justify-between items-center border-b border-white/5 pb-2"><span>Glow Facial</span> <strong class="text-amber-400">₹700</strong></li>
+                                <li class="flex justify-between items-center border-b border-white/5 pb-2"><span>Premium Facial</span> <strong class="text-amber-400">₹1,000</strong></li>
+                                <li class="flex justify-between items-center border-b border-white/5 pb-2"><span>De-Tan Treatment</span> <strong class="text-amber-400">₹500</strong></li>
+                                <li class="flex justify-between items-center"><span>Face Cleanup</span> <strong class="text-amber-400">₹250</strong></li>
+                            </ul>
+                        </div>
+                        <a href="#book" onclick="selectServiceForm('Skin & Facial Services')" class="w-full py-3 rounded-xl bg-white/5 hover:bg-amber-500 hover:text-black font-bold text-xs uppercase tracking-wider text-center transition-all border border-white/10">
+                            Book Facial Service
+                        </a>
+                    </div>
+
+                    <!-- Grooming Services Card -->
+                    <div class="p-8 rounded-3xl bg-charcoal-900 border border-white/10 flex flex-col justify-between hover:border-amber-500/40 transition-all shadow-xl">
+                        <div>
+                            <div class="w-12 h-12 rounded-2xl bg-amber-500/10 text-amber-400 flex items-center justify-center text-xl mb-6">
+                                <i class="fa-solid fa-user-tie"></i>
+                            </div>
+                            <h3 class="text-2xl font-serif font-bold mb-4">Grooming</h3>
+                            <ul class="space-y-3.5 mb-8 text-sm text-slate-300">
+                                <li class="flex justify-between items-center border-b border-white/5 pb-2"><span>Beard Trim</span> <strong class="text-amber-400">₹100</strong></li>
+                                <li class="flex justify-between items-center border-b border-white/5 pb-2"><span>Beard Styling</span> <strong class="text-amber-400">₹150</strong></li>
+                                <li class="flex justify-between items-center border-b border-white/5 pb-2"><span>Head Massage</span> <strong class="text-amber-400">₹200</strong></li>
+                                <li class="flex justify-between items-center border-b border-white/5 pb-2"><span>Hair Wash + Styling</span> <strong class="text-amber-400">₹250</strong></li>
+                                <li class="flex justify-between items-center border-b border-white/5 pb-2"><span>Full Grooming Package</span> <strong class="text-amber-400">₹500</strong></li>
+                                <li class="flex justify-between items-center"><span>Unisex Services</span> <strong class="text-amber-400">Available</strong></li>
+                            </ul>
+                        </div>
+                        <a href="#book" onclick="selectServiceForm('Grooming Services')" class="w-full py-3 rounded-xl bg-white/5 hover:bg-amber-500 hover:text-black font-bold text-xs uppercase tracking-wider text-center transition-all border border-white/10">
+                            Book Grooming
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="packages" class="py-24 bg-charcoal-900 border-t border-white/10">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-16">
+                    <span class="text-amber-400 font-semibold text-xs uppercase tracking-widest block mb-2">Value Offers</span>
+                    <h2 class="text-3xl sm:text-4xl font-serif font-bold mb-4">Special Packages</h2>
+                    <p class="text-slate-400">Curated packages designed for students, professionals, and wedding grooms.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Student Package -->
+                    <div class="p-8 rounded-3xl bg-charcoal-950 border border-white/10 flex flex-col justify-between relative overflow-hidden">
+                        <div>
+                            <span class="px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider bg-amber-500/10 text-amber-400 border border-amber-500/30 inline-block mb-4">Most Popular for Students</span>
+                            <h3 class="text-2xl font-serif font-bold mb-2">Student Package</h3>
+                            <div class="text-3xl font-serif font-bold text-amber-400 mb-6">₹399</div>
+                            <ul class="space-y-3 text-sm text-slate-300 mb-8">
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-400 text-xs"></i> Haircut</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-400 text-xs"></i> Beard Trim</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-400 text-xs"></i> Hair Wash</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-400 text-xs"></i> Basic Styling</li>
+                            </ul>
+                        </div>
+                        <a href="#book" onclick="selectServiceForm('Student Package (₹399)')" class="w-full py-3.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-black font-bold text-xs uppercase tracking-wider text-center transition-all shadow-lg shadow-amber-500/20">
+                            Book Student Package
+                        </a>
+                    </div>
+
+                    <!-- Premium Grooming Package -->
+                    <div class="p-8 rounded-3xl bg-charcoal-950 border-2 border-amber-500/50 flex flex-col justify-between relative overflow-hidden shadow-2xl">
+                        <div class="absolute top-0 right-0 bg-amber-500 text-black font-bold text-[10px] uppercase tracking-widest px-4 py-1 rounded-bl-xl">Best Value</div>
+                        <div>
+                            <span class="px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider bg-amber-500/10 text-amber-400 border border-amber-500/30 inline-block mb-4">Complete Refresh</span>
+                            <h3 class="text-2xl font-serif font-bold mb-2">Premium Grooming</h3>
+                            <div class="text-3xl font-serif font-bold text-amber-400 mb-6">₹799</div>
+                            <ul class="space-y-3 text-sm text-slate-300 mb-8">
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-400 text-xs"></i> Premium Haircut</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-400 text-xs"></i> Beard Styling</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-400 text-xs"></i> Hair Spa</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-400 text-xs"></i> Head Massage</li>
+                            </ul>
+                        </div>
+                        <a href="#book" onclick="selectServiceForm('Premium Grooming (₹799)')" class="w-full py-3.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-black font-bold text-xs uppercase tracking-wider text-center transition-all shadow-lg shadow-amber-500/20">
+                            Book Premium Package
+                        </a>
+                    </div>
+
+                    <!-- Wedding Groom Package -->
+                    <div class="p-8 rounded-3xl bg-charcoal-950 border border-white/10 flex flex-col justify-between relative overflow-hidden">
+                        <div>
+                            <span class="px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider bg-amber-500/10 text-amber-400 border border-amber-500/30 inline-block mb-4">Special Occasion</span>
+                            <h3 class="text-2xl font-serif font-bold mb-2">Wedding Groom</h3>
+                            <div class="text-3xl font-serif font-bold text-amber-400 mb-6">₹2,499</div>
+                            <ul class="space-y-3 text-sm text-slate-300 mb-8">
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-400 text-xs"></i> Haircut & Beard Styling</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-400 text-xs"></i> Facial & De-Tan Treatment</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-400 text-xs"></i> Hair Styling & Head Massage</li>
+                            </ul>
+                        </div>
+                        <a href="#book" onclick="selectServiceForm('Wedding Groom Package (₹2,499)')" class="w-full py-3.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-black font-bold text-xs uppercase tracking-wider text-center transition-all shadow-lg shadow-amber-500/20">
+                            Book Wedding Package
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="pricing" class="py-24 border-t border-white/10">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-16">
+                    <span class="text-amber-400 font-semibold text-xs uppercase tracking-widest block mb-2">Transparent Rates</span>
+                    <h2 class="text-3xl sm:text-4xl font-serif font-bold mb-4">Complete Pricing Table</h2>
+                    <p class="text-slate-400">All prices are inclusive of taxes. No hidden charges.</p>
+                </div>
+
+                <div class="bg-charcoal-900 rounded-3xl border border-white/10 overflow-hidden shadow-2xl">
+                    <div class="p-6 sm:p-8 border-b border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4">
+                        <div class="relative w-full sm:w-72">
+                            <i class="fa-solid fa-search absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 text-xs"></i>
+                            <input type="text" id="priceSearch" placeholder="Search service..." class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-charcoal-950 border border-white/10 focus:outline-none focus:border-amber-500 text-sm">
+                        </div>
+                        <span class="text-xs text-slate-400">Updated for 2026</span>
+                    </div>
+
+                    <div class="overflow-x-auto">
+                        <table id="pricingTable" class="w-full text-left border-collapse">
+                            <thead>
+                                <tr class="border-b border-white/10 text-xs uppercase tracking-wider text-amber-400 bg-charcoal-950/50">
+                                    <th class="py-4 px-6">Service Name</th>
+                                    <th class="py-4 px-6">Category</th>
+                                    <th class="py-4 px-6">Price</th>
+                                    <th class="py-4 px-6 text-right">Action</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-white/5 text-sm">
+                                <tr class="hover:bg-white/5 transition-colors">
+                                    <td class="py-4 px-6 font-medium">Basic Haircut</td>
+                                    <td class="py-4 px-6 text-slate-400 text-xs">Hair Services</td>
+                                    <td class="py-4 px-6 text-amber-400 font-bold">₹150</td>
+                                    <td class="py-4 px-6 text-right"><button onclick="selectServiceForm('Basic Haircut')" class="px-3 py-1.5 rounded-lg bg-amber-500/10 hover:bg-amber-500 hover:text-black text-amber-400 font-bold text-xs transition-all">Book</button></td>
+                                </tr>
+                                <tr class="hover:bg-white/5 transition-colors">
+                                    <td class="py-4 px-6 font-medium">Premium Haircut</td>
+                                    <td class="py-4 px-6 text-slate-400 text-xs">Hair Services</td>
+                                    <td class="py-4 px-6 text-amber-400 font-bold">₹250</td>
+                                    <td class="py-4 px-6 text-right"><button onclick="selectServiceForm('Premium Haircut')" class="px-3 py-1.5 rounded-lg bg-amber-500/10 hover:bg-amber-500 hover:text-black text-amber-400 font-bold text-xs transition-all">Book</button></td>
+                                </tr>
+                                <tr class="hover:bg-white/5 transition-colors">
+                                    <td class="py-4 px-6 font-medium">Hair Styling</td>
+                                    <td class="py-4 px-6 text-slate-400 text-xs">Hair Services</td>
+                                    <td class="py-4 px-6 text-amber-400 font-bold">₹200</td>
+                                    <td class="py-4 px-6 text-right"><button onclick="selectServiceForm('Hair Styling')" class="px-3 py-1.5 rounded-lg bg-amber-500/10 hover:bg-amber-500 hover:text-black text-amber-400 font-bold text-xs transition-all">Book</button></td>
+                                </tr>
+                                <tr class="hover:bg-white/5 transition-colors">
+                                    <td class="py-4 px-6 font-medium">Beard Trim</td>
+                                    <td class="py-4 px-6 text-slate-400 text-xs">Grooming</td>
+                                    <td class="py-4 px-6 text-amber-400 font-bold">₹100</td>
+                                    <td class="py-4 px-6 text-right"><button onclick="selectServiceForm('Beard Trim')" class="px-3 py-1.5 rounded-lg bg-amber-500/10 hover:bg-amber-500 hover:text-black text-amber-400 font-bold text-xs transition-all">Book</button></td>
+                                </tr>
+                                <tr class="hover:bg-white/5 transition-colors">
+                                    <td class="py-4 px-6 font-medium">Beard Styling</td>
+                                    <td class="py-4 px-6 text-slate-400 text-xs">Grooming</td>
+                                    <td class="py-4 px-6 text-amber-400 font-bold">₹150</td>
+                                    <td class="py-4 px-6 text-right"><button onclick="selectServiceForm('Beard Styling')" class="px-3 py-1.5 rounded-lg bg-amber-500/10 hover:bg-amber-500 hover:text-black text-amber-400 font-bold text-xs transition-all">Book</button></td>
+                                </tr>
+                                <tr class="hover:bg-white/5 transition-colors">
+                                    <td class="py-4 px-6 font-medium">Hair Spa</td>
+                                    <td class="py-4 px-6 text-slate-400 text-xs">Hair Services</td>
+                                    <td class="py-4 px-6 text-amber-400 font-bold">₹600</td>
+                                    <td class="py-4 px-6 text-right"><button onclick="selectServiceForm('Hair Spa')" class="px-3 py-1.5 rounded-lg bg-amber-500/10 hover:bg-amber-500 hover:text-black text-amber-400 font-bold text-xs transition-all">Book</button></td>
+                                </tr>
+                                <tr class="hover:bg-white/5 transition-colors">
+                                    <td class="py-4 px-6 font-medium">Hair Smoothening</td>
+                                    <td class="py-4 px-6 text-slate-400 text-xs">Hair Services</td>
+                                    <td class="py-4 px-6 text-amber-400 font-bold">₹2,500+</td>
+                                    <td class="py-4 px-6 text-right"><button onclick="selectServiceForm('Hair Smoothening')" class="px-3 py-1.5 rounded-lg bg-amber-500/10 hover:bg-amber-500 hover:text-black text-amber-400 font-bold text-xs transition-all">Book</button></td>
+                                </tr>
+                                <tr class="hover:bg-white/5 transition-colors">
+                                    <td class="py-4 px-6 font-medium">Hair Keratin Treatment</td>
+                                    <td class="py-4 px-6 text-slate-400 text-xs">Hair Services</td>
+                                    <td class="py-4 px-6 text-amber-400 font-bold">₹3,000+</td>
+                                    <td class="py-4 px-6 text-right"><button onclick="selectServiceForm('Hair Keratin Treatment')" class="px-3 py-1.5 rounded-lg bg-amber-500/10 hover:bg-amber-500 hover:text-black text-amber-400 font-bold text-xs transition-all">Book</button></td>
+                                </tr>
+                                <tr class="hover:bg-white/5 transition-colors">
+                                    <td class="py-4 px-6 font-medium">Global Hair Colour</td>
+                                    <td class="py-4 px-6 text-slate-400 text-xs">Hair Services</td>
+                                    <td class="py-4 px-6 text-amber-400 font-bold">₹1,500+</td>
+                                    <td class="py-4 px-6 text-right"><button onclick="selectServiceForm('Global Hair Colour')" class="px-3 py-1.5 rounded-lg bg-amber-500/10 hover:bg-amber-500 hover:text-black text-amber-400 font-bold text-xs transition-all">Book</button></td>
+                                </tr>
+                                <tr class="hover:bg-white/5 transition-colors">
+                                    <td class="py-4 px-6 font-medium">Basic Cleanup</td>
+                                    <td class="py-4 px-6 text-slate-400 text-xs">Skin & Facials</td>
+                                    <td class="py-4 px-6 text-amber-400 font-bold">₹300</td>
+                                    <td class="py-4 px-6 text-right"><button onclick="selectServiceForm('Basic Cleanup')" class="px-3 py-1.5 rounded-lg bg-amber-500/10 hover:bg-amber-500 hover:text-black text-amber-400 font-bold text-xs transition-all">Book</button></td>
+                                </tr>
+                                <tr class="hover:bg-white/5 transition-colors">
+                                    <td class="py-4 px-6 font-medium">Fruit Facial</td>
+                                    <td class="py-4 px-6 text-slate-400 text-xs">Skin & Facials</td>
+                                    <td class="py-4 px-6 text-amber-400 font-bold">₹500</td>
+                                    <td class="py-4 px-6 text-right"><button onclick="selectServiceForm('Fruit Facial')" class="px-3 py-1.5 rounded-lg bg-amber-500/10 hover:bg-amber-500 hover:text-black text-amber-400 font-bold text-xs transition-all">Book</button></td>
+                                </tr>
+                                <tr class="hover:bg-white/5 transition-colors">
+                                    <td class="py-4 px-6 font-medium">Glow Facial</td>
+                                    <td class="py-4 px-6 text-slate-400 text-xs">Skin & Facials</td>
+                                    <td class="py-4 px-6 text-amber-400 font-bold">₹700</td>
+                                    <td class="py-4 px-6 text-right"><button onclick="selectServiceForm('Glow Facial')" class="px-3 py-1.5 rounded-lg bg-amber-500/10 hover:bg-amber-500 hover:text-black text-amber-400 font-bold text-xs transition-all">Book</button></td>
+                                </tr>
+                                <tr class="hover:bg-white/5 transition-colors">
+                                    <td class="py-4 px-6 font-medium">Premium Facial</td>
+                                    <td class="py-4 px-6 text-slate-400 text-xs">Skin & Facials</td>
+                                    <td class="py-4 px-6 text-amber-400 font-bold">₹1,000</td>
+                                    <td class="py-4 px-6 text-right"><button onclick="selectServiceForm('Premium Facial')" class="px-3 py-1.5 rounded-lg bg-amber-500/10 hover:bg-amber-500 hover:text-black text-amber-400 font-bold text-xs transition-all">Book</button></td>
+                                </tr>
+                                <tr class="hover:bg-white/5 transition-colors">
+                                    <td class="py-4 px-6 font-medium">De-Tan Treatment</td>
+                                    <td class="py-4 px-6 text-slate-400 text-xs">Skin & Facials</td>
+                                    <td class="py-4 px-6 text-amber-400 font-bold">₹500</td>
+                                    <td class="py-4 px-6 text-right"><button onclick="selectServiceForm('De-Tan Treatment')" class="px-3 py-1.5 rounded-lg bg-amber-500/10 hover:bg-amber-500 hover:text-black text-amber-400 font-bold text-xs transition-all">Book</button></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="py-24 bg-charcoal-900 border-t border-white/10">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-16">
+                    <span class="text-amber-400 font-semibold text-xs uppercase tracking-widest block mb-2">Visual Showcase</span>
+                    <h2 class="text-3xl sm:text-4xl font-serif font-bold mb-4">Our Gallery & Interior</h2>
+                    <p class="text-slate-400">Explore our studio ambiance and styling transformations.</p>
+                </div>
+
+                <!-- Gallery filter buttons -->
+                <div class="flex flex-wrap justify-center gap-3 mb-12">
+                    <button onclick="filterGallery('all')" class="gallery-btn px-5 py-2 rounded-full bg-amber-500 text-black text-xs font-bold uppercase tracking-wider transition-all">All</button>
+                    <button onclick="filterGallery('hair')" class="gallery-btn px-5 py-2 rounded-full bg-charcoal-950 text-slate-300 border border-white/10 text-xs font-bold uppercase tracking-wider hover:border-amber-500 transition-all">Haircuts & Styling</button>
+                    <button onclick="filterGallery('beard')" class="gallery-btn px-5 py-2 rounded-full bg-charcoal-950 text-slate-300 border border-white/10 text-xs font-bold uppercase tracking-wider hover:border-amber-500 transition-all">Beard Design</button>
+                    <button onclick="filterGallery('interior')" class="gallery-btn px-5 py-2 rounded-full bg-charcoal-950 text-slate-300 border border-white/10 text-xs font-bold uppercase tracking-wider hover:border-amber-500 transition-all">Salon Interior</button>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="gallery-item hair rounded-2xl overflow-hidden group relative h-72 border border-white/10">
+                        <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&q=80&w=800" alt="Haircut styling" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.src='https://placehold.co/600x600/121315/D4AF37?text=Haircut'">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+                            <div>
+                                <span class="text-amber-400 text-xs font-bold uppercase tracking-wider">Hair Styling</span>
+                                <h4 class="text-lg font-serif font-bold text-white">Modern Fade & Texture</h4>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item interior rounded-2xl overflow-hidden group relative h-72 border border-white/10">
+                        <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&q=80&w=800" alt="Salon interior" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.src='https://placehold.co/600x600/121315/D4AF37?text=Interior'">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+                            <div>
+                                <span class="text-amber-400 text-xs font-bold uppercase tracking-wider">Interior</span>
+                                <h4 class="text-lg font-serif font-bold text-white">Model Town Studio</h4>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item beard rounded-2xl overflow-hidden group relative h-72 border border-white/10">
+                        <img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&q=80&w=800" alt="Beard grooming" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.src='https://placehold.co/600x600/121315/D4AF37?text=Beard+Trim'">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+                            <div>
+                                <span class="text-amber-400 text-xs font-bold uppercase tracking-wider">Grooming</span>
+                                <h4 class="text-lg font-serif font-bold text-white">Precision Beard Shaping</h4>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item hair rounded-2xl overflow-hidden group relative h-72 border border-white/10">
+                        <img src="https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?auto=format&fit=crop&q=80&w=800" alt="Hair colouring" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.src='https://placehold.co/600x600/121315/D4AF37?text=Hair+Color'">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+                            <div>
+                                <span class="text-amber-400 text-xs font-bold uppercase tracking-wider">Hair Colour</span>
+                                <h4 class="text-lg font-serif font-bold text-white">Global Highlights & Tone</h4>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item interior rounded-2xl overflow-hidden group relative h-72 border border-white/10">
+                        <img src="https://images.unsplash.com/photo-1582094835848-b46760e621f2?auto=format&fit=crop&q=80&w=800" alt="Styling chairs" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.src='https://placehold.co/600x600/121315/D4AF37?text=Studio'">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+                            <div>
+                                <span class="text-amber-400 text-xs font-bold uppercase tracking-wider">Interior</span>
+                                <h4 class="text-lg font-serif font-bold text-white">Comfortable Workstations</h4>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item beard rounded-2xl overflow-hidden group relative h-72 border border-white/10">
+                        <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&q=80&w=800" alt="Grooming session" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.src='https://placehold.co/600x600/121315/D4AF37?text=Grooming'">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+                            <div>
+                                <span class="text-amber-400 text-xs font-bold uppercase tracking-wider">Grooming</span>
+                                <h4 class="text-lg font-serif font-bold text-white">Complete Gentleman Groom</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="reviews" class="py-24 border-t border-white/10">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-16">
+                    <span class="text-amber-400 font-semibold text-xs uppercase tracking-widest block mb-2">Testimonials</span>
+                    <h2 class="text-3xl sm:text-4xl font-serif font-bold mb-4">What Our Clients Say</h2>
+                    <p class="text-slate-400">Read verified reviews from students, professionals, and families.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="p-8 rounded-3xl bg-charcoal-900 border border-white/10 flex flex-col justify-between">
+                        <div>
+                            <div class="flex text-amber-400 space-x-1 mb-4 text-sm">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="text-slate-300 text-sm italic mb-6 leading-relaxed">
+                                "Really good haircut and friendly staff. The service was quick and professional."
+                            </p>
+                        </div>
+                        <div class="flex items-center gap-3 pt-4 border-t border-white/5">
+                            <div class="w-10 h-10 rounded-full bg-amber-500/10 text-amber-400 flex items-center justify-center font-bold text-sm">A</div>
+                            <div>
+                                <h4 class="font-bold text-sm">Arjun</h4>
+                                <span class="text-xs text-slate-400">College Student</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="p-8 rounded-3xl bg-charcoal-900 border border-white/10 flex flex-col justify-between">
+                        <div>
+                            <div class="flex text-amber-400 space-x-1 mb-4 text-sm">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="text-slate-300 text-sm italic mb-6 leading-relaxed">
+                                "The salon has a very clean and modern environment. Loved the hair styling."
+                            </p>
+                        </div>
+                        <div class="flex items-center gap-3 pt-4 border-t border-white/5">
+                            <div class="w-10 h-10 rounded-full bg-amber-500/10 text-amber-400 flex items-center justify-center font-bold text-sm">S</div>
+                            <div>
+                                <h4 class="font-bold text-sm">Simran</h4>
+                                <span class="text-xs text-slate-400">Regular Client</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="p-8 rounded-3xl bg-charcoal-900 border border-white/10 flex flex-col justify-between">
+                        <div>
+                            <div class="flex text-amber-400 space-x-1 mb-4 text-sm">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+                            </div>
+                            <p class="text-slate-300 text-sm italic mb-6 leading-relaxed">
+                                "Good service at reasonable prices. The staff is very helpful and polite."
+                            </p>
+                        </div>
+                        <div class="flex items-center gap-3 pt-4 border-t border-white/5">
+                            <div class="w-10 h-10 rounded-full bg-amber-500/10 text-amber-400 flex items-center justify-center font-bold text-sm">R</div>
+                            <div>
+                                <h4 class="font-bold text-sm">Rohit</h4>
+                                <span class="text-xs text-slate-400">Working Professional</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="p-8 rounded-3xl bg-charcoal-900 border border-white/10 flex flex-col justify-between">
+                        <div>
+                            <div class="flex text-amber-400 space-x-1 mb-4 text-sm">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="text-slate-300 text-sm italic mb-6 leading-relaxed">
+                                "Booked the grooming package for a wedding and the results were great."
+                            </p>
+                        </div>
+                        <div class="flex items-center gap-3 pt-4 border-t border-white/5">
+                            <div class="w-10 h-10 rounded-full bg-amber-500/10 text-amber-400 flex items-center justify-center font-bold text-sm">K</div>
+                            <div>
+                                <h4 class="font-bold text-sm">Karan</h4>
+                                <span class="text-xs text-slate-400">Groom Package Client</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="book" class="py-24 bg-charcoal-900 border-t border-white/10">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <span class="text-amber-400 font-semibold text-xs uppercase tracking-widest block mb-2">Get In Touch</span>
+                        <h2 class="text-3xl sm:text-4xl font-serif font-bold mb-6">Book Your Appointment</h2>
+                        <p class="text-slate-300 mb-8 font-light leading-relaxed">
+                            Fill out the booking form to secure your slot or reach out to us directly through phone or email. We are open Monday through Sunday from 10:00 AM to 8:30 PM.
+                        </p>
+
+                        <div class="space-y-6">
+                            <div class="flex items-start space-x-4">
+                                <div class="w-12 h-12 rounded-2xl bg-amber-500/10 text-amber-400 flex items-center justify-center text-lg flex-shrink-0">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-sm text-white">Location</h4>
+                                    <p class="text-slate-400 text-xs mt-1">Model Town, Panipat, Haryana, India</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start space-x-4">
+                                <div class="w-12 h-12 rounded-2xl bg-amber-500/10 text-amber-400 flex items-center justify-center text-lg flex-shrink-0">
+                                    <i class="fa-solid fa-phone"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-sm text-white">Phone</h4>
+                                    <p class="text-slate-400 text-xs mt-1">+91 98765 43210</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start space-x-4">
+                                <div class="w-12 h-12 rounded-2xl bg-amber-500/10 text-amber-400 flex items-center justify-center text-lg flex-shrink-0">
+                                    <i class="fa-solid fa-envelope"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-sm text-white">Email</h4>
+                                    <p class="text-slate-400 text-xs mt-1">hello@urbanglowsalon.in</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start space-x-4">
+                                <div class="w-12 h-12 rounded-2xl bg-amber-500/10 text-amber-400 flex items-center justify-center text-lg flex-shrink-0">
+                                    <i class="fa-solid fa-clock"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-sm text-white">Opening Hours</h4>
+                                    <p class="text-slate-400 text-xs mt-1">Monday – Sunday: 10:00 AM – 8:30 PM</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Booking Form -->
+                    <div class="p-8 sm:p-10 rounded-3xl bg-charcoal-950 border border-white/10 shadow-2xl">
+                        <h3 class="text-2xl font-serif font-bold mb-6">Appointment Request</h3>
+                        <form id="bookingForm" class="space-y-4">
+                            <div>
+                                <label class="block text-xs font-medium uppercase tracking-wider text-slate-400 mb-2">Your Name</label>
+                                <input type="text" id="bookName" required placeholder="Enter your name" class="w-full px-4 py-3 rounded-xl bg-charcoal-900 border border-white/10 focus:outline-none focus:border-amber-500 text-sm text-white">
+                            </div>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-xs font-medium uppercase tracking-wider text-slate-400 mb-2">Phone Number</label>
+                                    <input type="tel" id="bookPhone" required placeholder="+91 98765 43210" class="w-full px-4 py-3 rounded-xl bg-charcoal-900 border border-white/10 focus:outline-none focus:border-amber-500 text-sm text-white">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-medium uppercase tracking-wider text-slate-400 mb-2">Select Service</label>
+                                    <select id="bookService" class="w-full px-4 py-3 rounded-xl bg-charcoal-900 border border-white/10 focus:outline-none focus:border-amber-500 text-sm text-white">
+                                        <option value="Basic Haircut">Basic Haircut (₹150)</option>
+                                        <option value="Premium Haircut">Premium Haircut (₹250)</option>
+                                        <option value="Hair Styling">Hair Styling (₹200)</option>
+                                        <option value="Beard Trim">Beard Trim (₹100)</option>
+                                        <option value="Beard Styling">Beard Styling (₹150)</option>
+                                        <option value="Hair Spa">Hair Spa (₹600)</option>
+                                        <option value="Hair Smoothening">Hair Smoothening (₹2,500+)</option>
+                                        <option value="Hair Keratin Treatment">Hair Keratin Treatment (₹3,000+)</option>
+                                        <option value="Global Hair Colour">Global Hair Colour (₹1,500+)</option>
+                                        <option value="Basic Cleanup">Basic Cleanup (₹300)</option>
+                                        <option value="Fruit Facial">Fruit Facial (₹500)</option>
+                                        <option value="Glow Facial">Glow Facial (₹700)</option>
+                                        <option value="Premium Facial">Premium Facial (₹1,000)</option>
+                                        <option value="De-Tan Treatment">De-Tan Treatment (₹500)</option>
+                                        <option value="Student Package">Student Package (₹399)</option>
+                                        <option value="Premium Grooming">Premium Grooming (₹799)</option>
+                                        <option value="Wedding Groom Package">Wedding Groom Package (₹2,499)</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-xs font-medium uppercase tracking-wider text-slate-400 mb-2">Preferred Date</label>
+                                    <input type="date" id="bookDate" required class="w-full px-4 py-3 rounded-xl bg-charcoal-900 border border-white/10 focus:outline-none focus:border-amber-500 text-sm text-white">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-medium uppercase tracking-wider text-slate-400 mb-2">Preferred Time</label>
+                                    <input type="time" id="bookTime" required class="w-full px-4 py-3 rounded-xl bg-charcoal-900 border border-white/10 focus:outline-none focus:border-amber-500 text-sm text-white">
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-medium uppercase tracking-wider text-slate-400 mb-2">Additional Message (Optional)</label>
+                                <textarea id="bookMessage" rows="3" placeholder="Any specific requirements..." class="w-full px-4 py-3 rounded-xl bg-charcoal-900 border border-white/10 focus:outline-none focus:border-amber-500 text-sm text-white"></textarea>
+                            </div>
+                            <button type="submit" class="w-full py-4 rounded-xl bg-amber-500 hover:bg-amber-400 text-black font-bold text-xs uppercase tracking-wider shadow-lg shadow-amber-500/20 transition-all">
+                                Confirm Booking Request
+                            </button>
+                            <div id="bookingToast" class="hidden p-4 rounded-xl bg-emerald-500/20 border border-emerald-500/40 text-emerald-300 text-xs font-medium text-center">
+                                <i class="fa-solid fa-circle-check mr-2"></i> Thank you! Your appointment request has been received. We will call you to confirm shortly.
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-charcoal-950 border-t border-white/10 py-12 text-sm text-slate-400">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-6">
+            <div class="flex items-center space-x-3">
+                <div class="w-8 h-8 rounded-full bg-amber-500 flex items-center justify-center text-black font-serif font-bold text-sm">
+                    UG
+                </div>
+                <span class="font-serif font-bold text-white tracking-wider">URBANGLOW SALON & STUDIO</span>
+            </div>
+            <p class="text-xs text-center">&copy; 2026 UrbanGlow Salon & Studio, Panipat. All rights reserved.</p>
+            <div class="flex space-x-4 text-amber-400">
+                <a href="#" class="hover:text-white transition-colors"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="hover:text-white transition-colors"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#" class="hover:text-white transition-colors"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Fixed Pop-Out Bottom Action Bar for Mobile Screens -->
+    <div class="fixed bottom-4 left-4 right-4 z-50 sm:hidden">
+        <div class="bg-charcoal-900/95 backdrop-blur-md border border-amber-500/30 rounded-2xl p-2.5 shadow-2xl shadow-black/80 flex items-center justify-around gap-2">
+            
+            <!-- Call Button -->
+            <a href="tel:+919876543210" class="flex-1 flex items-center justify-center gap-2 py-2.5 px-3 rounded-xl bg-charcoal-950 border border-white/10 hover:border-amber-500 text-amber-400 font-bold text-xs uppercase tracking-wider transition-all transform hover:scale-105 shadow-md active:scale-95">
+                <i class="fa-solid fa-phone text-sm"></i>
+                <span>Call</span>
+            </a>
+
+            <!-- WhatsApp Pop-Out Center Button -->
+            <a href="https://wa.me/919876543210?text=Hi%20UrbanGlow%20Salon,%20I%20want%20to%20inquire%20about%20your%20services." target="_blank" class="flex items-center justify-center w-12 h-12 -mt-6 rounded-full bg-gradient-to-tr from-emerald-600 to-emerald-400 text-white shadow-xl shadow-emerald-500/40 border-2 border-charcoal-950 hover:scale-110 transition-transform active:scale-95 animate-bounce">
+                <i class="fa-brands fa-whatsapp text-2xl"></i>
+            </a>
+
+            <!-- Book Appointment Button -->
+            <a href="#book" class="flex-1 flex items-center justify-center gap-2 py-2.5 px-3 rounded-xl bg-gradient-to-r from-amber-500 to-amber-600 text-black font-bold text-xs uppercase tracking-wider transition-all transform hover:scale-105 shadow-lg shadow-amber-500/30 active:scale-95">
+                <i class="fa-solid fa-calendar-check text-sm"></i>
+                <span>Book</span>
+            </a>
+
+        </div>
+    </div>
+
+    <style>
+        /* Extra padding bottom on mobile body to prevent content from hiding behind the fixed bottom bar */
+        @media (max-width: 640px) {
+            body {
+                padding-bottom: 90px;
+            }
+        }
+    </style>
+
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu on link click
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Select Service helper for Package & Service cards
+        function selectServiceForm(serviceName) {
+            const selectEl = document.getElementById('bookService');
+            for (let i = 0; i < selectEl.options.length; i++) {
+                if (selectEl.options[i].value.toLowerCase().includes(serviceName.toLowerCase())) {
+                    selectEl.selectedIndex = i;
+                    break;
+                }
+            }
+        }
+
+        // Gallery Filtering
+        function filterGallery(category) {
+            const items = document.querySelectorAll('.gallery-item');
+            const buttons = document.querySelectorAll('.gallery-btn');
+
+            buttons.forEach(btn => {
+                btn.classList.remove('bg-amber-500', 'text-black');
+                btn.classList.add('bg-charcoal-950', 'text-slate-300', 'border', 'border-white/10');
+            });
+
+            event.target.classList.remove('bg-charcoal-950', 'text-slate-300', 'border', 'border-white/10');
+            event.target.classList.add('bg-amber-500', 'text-black');
+
+            items.forEach(item => {
+                if (category === 'all' || item.classList.contains(category)) {
+                    item.style.display = 'block';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        }
+
+        // Pricing Table Search
+        const priceSearch = document.getElementById('priceSearch');
+        const pricingTable = document.getElementById('pricingTable');
+        const rows = pricingTable.querySelectorAll('tbody tr');
+
+        priceSearch.addEventListener('input', (e) => {
+            const query = e.target.value.toLowerCase();
+            rows.forEach(row => {
+                const text = row.textContent.toLowerCase();
+                if (text.includes(query)) {
+                    row.style.display = '';
+                } else {
+                    row.style.display = 'none';
+                }
+            });
+        });
+
+        // Booking Form Submission
+        const bookingForm = document.getElementById('bookingForm');
+        const bookingToast = document.getElementById('bookingToast');
+
+        bookingForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            bookingToast.classList.remove('hidden');
+            bookingForm.reset();
+            setTimeout(() => {
+                bookingToast.classList.add('hidden');
+            }, 5000);
+        });
+    </script>
+</body>
+</html>
